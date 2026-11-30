@@ -1,23 +1,22 @@
 import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
-import sheet00 from "@/assets/rt-burger-hq-sheet-00.jpg.asset.json";
-import sheet01 from "@/assets/rt-burger-hq-sheet-01.jpg.asset.json";
-import sheet02 from "@/assets/rt-burger-hq-sheet-02.jpg.asset.json";
-import sheet03 from "@/assets/rt-burger-hq-sheet-03.jpg.asset.json";
-import sheet04 from "@/assets/rt-burger-hq-sheet-04.jpg.asset.json";
-import sheet05 from "@/assets/rt-burger-hq-sheet-05.jpg.asset.json";
-import sheet06 from "@/assets/rt-burger-hq-sheet-06.jpg.asset.json";
-import sheet07 from "@/assets/rt-burger-hq-sheet-07.jpg.asset.json";
-import sheet08 from "@/assets/rt-burger-hq-sheet-08.jpg.asset.json";
-import sheet09 from "@/assets/rt-burger-hq-sheet-09.jpg.asset.json";
-import sheet10 from "@/assets/rt-burger-hq-sheet-10.jpg.asset.json";
-import posterAsset from "@/assets/rt-burger-hq-poster.jpg.asset.json";
+import sheet00 from "@/assets/rt-burger-fall-sheet-00.jpg.asset.json";
+import sheet01 from "@/assets/rt-burger-fall-sheet-01.jpg.asset.json";
+import sheet02 from "@/assets/rt-burger-fall-sheet-02.jpg.asset.json";
+import sheet03 from "@/assets/rt-burger-fall-sheet-03.jpg.asset.json";
+import sheet04 from "@/assets/rt-burger-fall-sheet-04.jpg.asset.json";
+import sheet05 from "@/assets/rt-burger-fall-sheet-05.jpg.asset.json";
+import sheet06 from "@/assets/rt-burger-fall-sheet-06.jpg.asset.json";
+import sheet07 from "@/assets/rt-burger-fall-sheet-07.jpg.asset.json";
+import sheet08 from "@/assets/rt-burger-fall-sheet-08.jpg.asset.json";
+import sheet09 from "@/assets/rt-burger-fall-sheet-09.jpg.asset.json";
+import posterAsset from "@/assets/rt-burger-fall-poster.jpg.asset.json";
 
-const SHEETS = [sheet00, sheet01, sheet02, sheet03, sheet04, sheet05, sheet06, sheet07, sheet08, sheet09, sheet10];
-const LAST_FRAME = 274;
+const SHEETS = [sheet00, sheet01, sheet02, sheet03, sheet04, sheet05, sheet06, sheet07, sheet08, sheet09];
+const LAST_FRAME = 235;
 const FRAMES_PER_SHEET = 25;
 const SPRITE_COLUMNS = 5;
-const FRAME_WIDTH = 800;
-const FRAME_HEIGHT = 450;
+const FRAME_WIDTH = 960;
+const FRAME_HEIGHT = 540;
 
 type InfoScrollSequenceProps = {
   children: ReactNode;
